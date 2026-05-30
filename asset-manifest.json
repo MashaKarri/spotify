@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/spotify/static/css/main.e6c13ad2.css",
+    "main.js": "/spotify/static/js/main.e8805a8c.js",
+    "index.html": "/spotify/index.html",
+    "main.e6c13ad2.css.map": "/spotify/static/css/main.e6c13ad2.css.map",
+    "main.e8805a8c.js.map": "/spotify/static/js/main.e8805a8c.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.e8805a8c.js"
+  ]
+}
